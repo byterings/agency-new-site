@@ -17,7 +17,7 @@ export function LogoMarquee() {
   const items = [...logos, ...logos];
 
   return (
-    <div className="overflow-hidden rounded-full border border-white/10 bg-white/[0.03] py-5">
+    <div className="overflow-hidden rounded-full border border-border bg-[rgba(255,243,236,0.82)] py-5">
       <motion.div
         animate={reduceMotion ? {} : { x: ["0%", "-50%"] }}
         transition={reduceMotion ? {} : { duration: 18, repeat: Infinity, ease: "linear" }}

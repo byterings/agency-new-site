@@ -24,7 +24,7 @@ export function BackToTop() {
           exit={reduceMotion ? {} : { opacity: 0, y: 20 }}
           transition={{ duration: 0.25 }}
           onClick={() => window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" })}
-          className="fixed bottom-6 right-6 z-50 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white shadow-card backdrop-blur-xl"
+          className="fixed bottom-6 right-6 z-50 inline-flex h-12 w-12 items-center justify-center rounded-full border border-border bg-[rgba(255,240,231,0.9)] text-brand-ink shadow-card backdrop-blur-xl"
         >
           <ArrowUp className="h-4 w-4" />
         </motion.button>

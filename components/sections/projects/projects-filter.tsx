@@ -20,7 +20,7 @@ export function ProjectsFilter({ selected, onSelect }: ProjectsFilterProps) {
             "rounded-full border px-4 py-2 text-sm transition",
             selected === category
               ? "border-brand-cyan bg-brand-cyan text-brand-ink"
-              : "border-white/10 bg-white/[0.03] text-slate-300 hover:bg-white/[0.06]"
+              : "border-border bg-[rgba(255,241,232,0.9)] text-muted hover:bg-[rgba(255,236,225,0.98)]"
           )}
         >
           {category}

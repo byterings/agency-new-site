@@ -12,11 +12,11 @@ export function CultureSection() {
               fill
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#06101f] via-[#06101f]/55 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[rgba(22,49,38,0.7)] via-[rgba(22,49,38,0.3)] to-transparent" />
           </div>
           <div className="p-8 md:p-10">
             <div className="text-xs uppercase tracking-[0.32em] text-brand-cyan">Culture</div>
-            <h2 className="mt-4 text-3xl text-white md:text-5xl">
+            <h2 className="mt-4 text-3xl text-brand-ink md:text-5xl">
               Serious about craft. Easy to work with.
             </h2>
             <p className="mt-6 max-w-2xl text-base leading-8">
@@ -28,13 +28,13 @@ export function CultureSection() {
         </div>
         <div className="grid gap-6">
           <div className="glass-panel rounded-[2rem] p-6">
-            <div className="text-3xl text-white">Remote by design</div>
+            <div className="text-3xl text-brand-ink">Remote by design</div>
             <p className="mt-4 text-sm leading-7">
               London, Dubai, Lisbon, and Toronto. We structure teams around expertise, not office geography.
             </p>
           </div>
           <div className="glass-panel rounded-[2rem] p-6">
-            <div className="text-3xl text-white">Senior touchpoints</div>
+            <div className="text-3xl text-brand-ink">Senior touchpoints</div>
             <p className="mt-4 text-sm leading-7">
               Strategy and creative leadership stay involved from kickoff through launch.
             </p>

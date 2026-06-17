@@ -13,7 +13,7 @@ export function FeaturedProjectsSection() {
             title="Work that shifts perception and supports growth."
             description="Each project combines positioning, craft, and measurable outcomes rather than surface-level decoration."
           />
-          <Link href="/projects" className="text-sm font-semibold text-white underline decoration-white/20 underline-offset-8">
+          <Link href="/projects" className="text-sm font-semibold text-brand-ink underline decoration-brand-cyan/40 underline-offset-8">
             View all projects
           </Link>
         </div>

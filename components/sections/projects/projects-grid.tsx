@@ -36,13 +36,13 @@ export function ProjectsGrid() {
             <div className="text-xs uppercase tracking-[0.28em] text-brand-cyan">
               {activeProject.category}
             </div>
-            <h3 className="mt-4 text-3xl text-white md:text-4xl">{activeProject.name}</h3>
+            <h3 className="mt-4 text-3xl text-brand-ink md:text-4xl">{activeProject.name}</h3>
             <p className="mt-5 text-base leading-8">{activeProject.impact}</p>
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {activeProject.metrics.map((metric) => (
-                <div key={metric.label} className="rounded-2xl border border-white/10 bg-white/[0.03] p-4">
-                  <div className="text-2xl text-white">{metric.value}</div>
-                  <div className="mt-2 text-xs uppercase tracking-[0.2em] text-slate-400">
+                <div key={metric.label} className="rounded-2xl border border-border bg-[rgba(255,240,231,0.88)] p-4">
+                  <div className="text-2xl text-brand-ink">{metric.value}</div>
+                  <div className="mt-2 text-xs uppercase tracking-[0.2em] text-muted">
                     {metric.label}
                   </div>
                 </div>

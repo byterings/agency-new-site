@@ -10,16 +10,16 @@ export function HeroSection() {
     <section className="relative overflow-hidden pb-20 pt-12 md:pb-28 md:pt-24">
       <div className="shell grid items-end gap-16 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="relative z-10">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs uppercase tracking-[0.28em] text-slate-300">
+          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-[rgba(255,241,232,0.92)] px-4 py-2 text-xs uppercase tracking-[0.28em] text-muted shadow-card">
             <BadgeCheck className="h-3.5 w-3.5 text-brand-cyan" />
             Senior-led creative agency for ambitious brands
           </div>
-          <h1 className="mt-8 max-w-5xl text-5xl font-semibold leading-[0.96] text-white sm:text-6xl md:text-7xl lg:text-[5.6rem]">
+          <h1 className="mt-8 max-w-5xl text-5xl font-semibold leading-[0.96] text-brand-ink sm:text-6xl md:text-7xl lg:text-[5.6rem]">
             <TextReveal text="We build digital" />
             <TextReveal text="presence that" className="gradient-text" />
             <TextReveal text="feels as premium as the work behind it." />
           </h1>
-          <p className="mt-8 max-w-2xl text-base leading-8 text-slate-300 md:text-lg">
+          <p className="mt-8 max-w-2xl text-base leading-8 text-muted md:text-lg">
             Velora Studio blends strategy, design, and motion to create brand systems,
             websites, and product experiences that move serious buyers to act.
           </p>
@@ -27,9 +27,9 @@ export function HeroSection() {
             <MagneticButton href="/contact" label="Start your project" />
             <Link
               href="/projects"
-              className="inline-flex items-center gap-2 rounded-full border border-white/12 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/5"
+              className="inline-flex items-center gap-2 rounded-full border border-border bg-[rgba(255,240,232,0.9)] px-6 py-3 text-sm font-semibold text-brand-ink transition hover:bg-[rgba(255,236,225,0.98)]"
             >
-              <Play className="h-4 w-4 text-brand-peach" />
+              <Play className="h-4 w-4 text-brand-gold" />
               Explore case studies
             </Link>
           </div>
@@ -37,9 +37,9 @@ export function HeroSection() {
 
         <SectionParallax offset={36}>
           <div className="glass-panel relative overflow-hidden rounded-[2rem] p-6 shadow-glow">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(101,231,255,0.18),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(255,159,122,0.16),transparent_28%)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(126,217,87,0.18),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(243,219,132,0.18),transparent_28%)]" />
             <div className="relative grid gap-5">
-              <div className="relative overflow-hidden rounded-[1.6rem] border border-white/10">
+              <div className="relative overflow-hidden rounded-[1.6rem] border border-border">
                 <Image
                   src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=80"
                   alt="Velora Studio workspace"
@@ -47,24 +47,24 @@ export function HeroSection() {
                   height={900}
                   className="h-56 w-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#07101f] to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[rgba(22,49,38,0.6)] to-transparent" />
               </div>
-              <div className="rounded-[1.6rem] border border-white/10 bg-[#0c1730]/70 p-6">
+              <div className="rounded-[1.6rem] border border-border bg-[#e4f2d9]/85 p-6">
                 <div className="text-xs uppercase tracking-[0.28em] text-brand-cyan">Selected outcome</div>
-                <div className="mt-5 text-4xl font-semibold text-white">+62% qualified leads</div>
+                <div className="mt-5 text-4xl font-semibold text-brand-ink">+62% qualified leads</div>
                 <p className="mt-4 text-sm leading-7">
                   From a complete repositioning and Next.js rebuild for a private equity
                   firm that needed to look current without losing authority.
                 </p>
               </div>
               <div className="grid gap-5 sm:grid-cols-2">
-                <div className="rounded-[1.6rem] border border-white/10 bg-white/[0.04] p-6">
-                  <div className="text-sm text-slate-400">Launch tempo</div>
-                  <div className="mt-3 text-3xl text-white">6-12 weeks</div>
+                <div className="rounded-[1.6rem] border border-border bg-[rgba(255,240,231,0.88)] p-6">
+                  <div className="text-sm text-muted">Launch tempo</div>
+                  <div className="mt-3 text-3xl text-brand-ink">6-12 weeks</div>
                 </div>
-                <div className="rounded-[1.6rem] border border-white/10 bg-white/[0.04] p-6">
-                  <div className="text-sm text-slate-400">Client retention</div>
-                  <div className="mt-3 text-3xl text-white">87%</div>
+                <div className="rounded-[1.6rem] border border-border bg-[rgba(255,240,231,0.88)] p-6">
+                  <div className="text-sm text-muted">Client retention</div>
+                  <div className="mt-3 text-3xl text-brand-ink">87%</div>
                 </div>
               </div>
             </div>

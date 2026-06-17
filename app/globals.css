@@ -3,12 +3,12 @@
 @tailwind utilities;
 
 :root {
-  --background: #050816;
-  --foreground: #f4f7fb;
-  --muted: #94a3b8;
-  --border: rgba(255, 255, 255, 0.12);
-  --panel: rgba(11, 18, 34, 0.7);
-  --accent: #65e7ff;
+  --background: #f3fbea;
+  --foreground: #163126;
+  --muted: #557565;
+  --border: rgba(73, 114, 82, 0.18);
+  --panel: rgba(255, 243, 235, 0.82);
+  --accent: #7ed957;
   --font-sans: "Manrope", "Segoe UI", sans-serif;
   --font-display: "Sora", "Avenir Next", sans-serif;
 }
@@ -19,9 +19,9 @@ html {
 
 body {
   background:
-    radial-gradient(circle at top left, rgba(109, 124, 255, 0.2), transparent 28%),
-    radial-gradient(circle at 80% 20%, rgba(101, 231, 255, 0.15), transparent 24%),
-    radial-gradient(circle at bottom right, rgba(255, 159, 122, 0.12), transparent 28%),
+    radial-gradient(circle at top left, rgba(126, 217, 87, 0.18), transparent 28%),
+    radial-gradient(circle at 80% 20%, rgba(232, 244, 171, 0.32), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(243, 219, 132, 0.18), transparent 28%),
     var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
@@ -30,8 +30,8 @@ body {
 }
 
 ::selection {
-  background: rgba(101, 231, 255, 0.26);
-  color: #fff;
+  background: rgba(126, 217, 87, 0.3);
+  color: #163126;
 }
 
 @layer base {
@@ -48,7 +48,7 @@ body {
   }
 
   p {
-    @apply text-slate-300;
+    @apply text-muted;
   }
 }
 
@@ -58,7 +58,7 @@ body {
   }
 
   .glass-panel {
-    @apply border border-white/10 bg-white/[0.04] backdrop-blur-xl;
+    @apply border border-border bg-[rgba(255,243,235,0.82)] backdrop-blur-xl;
   }
 
   .section-space {
@@ -66,7 +66,7 @@ body {
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-white via-brand-cyan to-brand-peach bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-brand-forest via-brand-cyan to-brand-gold bg-clip-text text-transparent;
   }
 }
 

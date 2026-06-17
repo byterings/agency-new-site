@@ -19,7 +19,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               onClick={() => setOpenIndex(open ? -1 : index)}
               className="flex w-full items-center justify-between gap-6 text-left"
             >
-              <span className="text-lg font-medium text-white">{item.question}</span>
+              <span className="text-lg font-medium text-brand-ink">{item.question}</span>
               <ChevronDown className={`h-5 w-5 transition ${open ? "rotate-180" : ""}`} />
             </button>
             <AnimatePresence initial={false}>

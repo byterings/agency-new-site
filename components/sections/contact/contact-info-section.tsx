@@ -14,7 +14,7 @@ export function ContactInfoSection() {
         <div className="grid gap-6 md:grid-cols-2">
           <div className="glass-panel rounded-[2rem] p-6">
             <div className="text-sm uppercase tracking-[0.24em] text-brand-cyan">Direct</div>
-            <div className="mt-4 space-y-3 text-sm text-slate-300">
+            <div className="mt-4 space-y-3 text-sm text-muted">
               <p>{contactDetails.email}</p>
               <p>{contactDetails.phone}</p>
               <p>{contactDetails.hours}</p>
@@ -23,7 +23,7 @@ export function ContactInfoSection() {
           <div className="glass-panel rounded-[2rem] p-6">
             <div className="text-sm uppercase tracking-[0.24em] text-brand-cyan">Studio</div>
             <p className="mt-4 text-sm leading-7">{contactDetails.address}</p>
-            <div className="mt-5 flex gap-4 text-sm text-slate-300">
+            <div className="mt-5 flex gap-4 text-sm text-muted">
               {socialLinks.map((social) => (
                 <Link key={social.label} href={social.href}>
                   {social.label}

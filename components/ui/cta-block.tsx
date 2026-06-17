@@ -18,7 +18,7 @@ export function CtaBlock({
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-cyan to-transparent" />
       <div className="max-w-3xl">
         <div className="text-xs uppercase tracking-[0.32em] text-brand-cyan">Let’s build well</div>
-        <h2 className="mt-4 text-3xl text-white md:text-5xl">{title}</h2>
+        <h2 className="mt-4 text-3xl text-brand-ink md:text-5xl">{title}</h2>
         <p className="mt-5 max-w-2xl text-base leading-7 md:text-lg">{description}</p>
         <div className="mt-8">
           <MagneticButton href={primaryHref} label={primaryLabel} />

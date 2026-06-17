@@ -15,7 +15,7 @@ export function TimelineSection() {
             <div key={item.year} className="glass-panel grid gap-4 rounded-[1.7rem] p-6 md:grid-cols-[160px_1fr]">
               <div className="text-2xl text-brand-cyan">{item.year}</div>
               <div>
-                <h3 className="text-xl text-white">{item.title}</h3>
+                <h3 className="text-xl text-brand-ink">{item.title}</h3>
                 <p className="mt-3 text-sm leading-7">{item.description}</p>
               </div>
             </div>

@@ -38,10 +38,10 @@ export function Navbar() {
           <Link href="/" className="flex items-center gap-3">
             <Image src="/brand/logo-mark.svg" alt="Velora Studio" width={40} height={40} className="h-10 w-10" />
             <div>
-              <div className="font-display text-sm uppercase tracking-[0.28em] text-slate-300">
+              <div className="font-display text-sm uppercase tracking-[0.28em] text-brand-ink">
                 {siteName}
               </div>
-              <div className="text-xs text-slate-500">Strategy, motion, digital craft</div>
+              <div className="text-xs text-muted">Strategy, motion, digital craft</div>
             </div>
           </Link>
 
@@ -52,11 +52,11 @@ export function Navbar() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="group relative text-sm text-slate-300 transition hover:text-white"
+                  className="group relative text-sm text-muted transition hover:text-brand-ink"
                 >
                   {item.label}
                   <span
-                    className={`absolute -bottom-2 left-0 h-px bg-gradient-to-r from-brand-cyan to-brand-peach transition-all duration-300 ${
+                    className={`absolute -bottom-2 left-0 h-px bg-gradient-to-r from-brand-cyan to-brand-gold transition-all duration-300 ${
                       active ? "w-full" : "w-0 group-hover:w-full"
                     }`}
                   />

@@ -15,7 +15,7 @@ export function MissionSection() {
             <div className="text-sm uppercase tracking-[0.24em] text-brand-cyan">Core capabilities</div>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               {capabilities.map((item) => (
-                <div key={item} className="rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-slate-200">
+                <div key={item} className="rounded-2xl border border-border bg-[rgba(255,240,231,0.9)] px-4 py-3 text-sm text-muted">
                   {item}
                 </div>
               ))}
@@ -24,7 +24,7 @@ export function MissionSection() {
           <div className="grid gap-4">
             {values.map((value) => (
               <div key={value.title} className="glass-panel rounded-[1.7rem] p-6">
-                <h3 className="text-xl text-white">{value.title}</h3>
+                <h3 className="text-xl text-brand-ink">{value.title}</h3>
                 <p className="mt-3 text-sm leading-7">{value.description}</p>
               </div>
             ))}

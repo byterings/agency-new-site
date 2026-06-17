@@ -34,11 +34,11 @@ export function StatCounter({ value, suffix, label }: StatCounterProps) {
 
   return (
     <div ref={ref} className="glass-panel rounded-3xl p-6">
-      <div className="text-4xl font-semibold text-white md:text-5xl">
+      <div className="text-4xl font-semibold text-brand-ink md:text-5xl">
         {count}
         {suffix}
       </div>
-      <p className="mt-3 text-sm uppercase tracking-[0.2em] text-slate-400">{label}</p>
+      <p className="mt-3 text-sm uppercase tracking-[0.2em] text-muted">{label}</p>
     </div>
   );
 }

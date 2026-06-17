@@ -21,10 +21,10 @@ export function TeamMemberCard({
           className="h-80 w-full object-cover"
         />
         <div className="p-6">
-          <h3 className="text-2xl text-white">{member.name}</h3>
+          <h3 className="text-2xl text-brand-ink">{member.name}</h3>
           <div className="mt-2 text-sm uppercase tracking-[0.24em] text-brand-cyan">{member.role}</div>
           <p className="mt-4 text-sm leading-7">{member.bio}</p>
-          <div className="mt-5 flex gap-4 text-sm text-slate-300">
+          <div className="mt-5 flex gap-4 text-sm text-muted">
             {member.socials.map((social) => (
               <Link key={social.label} href={social.href}>
                 {social.label}

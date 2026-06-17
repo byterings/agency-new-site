@@ -29,15 +29,15 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
             className="h-72 w-full object-cover"
           />
         </motion.div>
-        <div className="absolute inset-0 bg-gradient-to-t from-[#07101f] via-[#07101f]/20 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[rgba(22,49,38,0.72)] via-[rgba(22,49,38,0.18)] to-transparent" />
       </div>
       <div className="p-6">
         <div className="text-xs uppercase tracking-[0.24em] text-brand-cyan">{project.category}</div>
-        <h3 className="mt-3 text-2xl text-white">{project.name}</h3>
+        <h3 className="mt-3 text-2xl text-brand-ink">{project.name}</h3>
         <p className="mt-3 text-sm leading-7">{project.description}</p>
         <div className="mt-6 flex flex-wrap gap-2">
           {project.technologies.map((tech) => (
-            <span key={tech} className="rounded-full border border-white/10 px-3 py-1 text-xs text-slate-300">
+            <span key={tech} className="rounded-full border border-border bg-[rgba(255,240,231,0.9)] px-3 py-1 text-xs text-muted">
               {tech}
             </span>
           ))}
