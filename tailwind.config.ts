@@ -17,14 +17,14 @@ const config: Config = {
         panel: "var(--panel)",
         accent: "var(--accent)",
         brand: {
-          ink: "#163126",
-          midnight: "#214636",
-          forest: "#28513f",
-          cyan: "#7ed957",
-          blue: "#b6e67c",
-          peach: "#f3db84",
-          gold: "#efe8b3",
-          sage: "#dbe8cf"
+          ink: "#31423c",
+          midnight: "#57685e",
+          forest: "#8ba888",
+          cyan: "#a8b78f",
+          blue: "#c7d9ed",
+          peach: "#f6f7f3",
+          gold: "#fdfdfc",
+          sage: "#dbe3d3"
         }
       },
       fontFamily: {
@@ -32,8 +32,8 @@ const config: Config = {
         display: ["var(--font-display)"]
       },
       boxShadow: {
-        glow: "0 22px 72px rgba(126, 217, 87, 0.18)",
-        card: "0 22px 64px rgba(46, 73, 54, 0.16)"
+        glow: "0 22px 72px rgba(168, 183, 143, 0.2)",
+        card: "0 20px 56px rgba(99, 119, 110, 0.14)"
       },
       backgroundImage: {
         "hero-grid":

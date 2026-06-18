@@ -10,7 +10,7 @@ export function HeroSection() {
     <section className="relative overflow-hidden pb-20 pt-12 md:pb-28 md:pt-24">
       <div className="shell grid items-end gap-16 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="relative z-10">
-          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-[rgba(255,241,232,0.92)] px-4 py-2 text-xs uppercase tracking-[0.28em] text-muted shadow-card">
+          <div className="inline-flex items-center gap-2 rounded-full border border-border bg-panel px-4 py-2 text-xs uppercase tracking-[0.28em] text-muted shadow-card">
             <BadgeCheck className="h-3.5 w-3.5 text-brand-cyan" />
             Senior-led creative agency for ambitious brands
           </div>
@@ -27,9 +27,9 @@ export function HeroSection() {
             <MagneticButton href="/contact" label="Start your project" />
             <Link
               href="/projects"
-              className="inline-flex items-center gap-2 rounded-full border border-border bg-[rgba(255,240,232,0.9)] px-6 py-3 text-sm font-semibold text-brand-ink transition hover:bg-[rgba(255,236,225,0.98)]"
+              className="inline-flex items-center gap-2 rounded-full border border-border bg-panel px-6 py-3 text-sm font-semibold text-brand-ink transition hover:bg-brand-peach"
             >
-              <Play className="h-4 w-4 text-brand-gold" />
+              <Play className="h-4 w-4 text-brand-forest" />
               Explore case studies
             </Link>
           </div>
@@ -37,7 +37,7 @@ export function HeroSection() {
 
         <SectionParallax offset={36}>
           <div className="glass-panel relative overflow-hidden rounded-[2rem] p-6 shadow-glow">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(126,217,87,0.18),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(243,219,132,0.18),transparent_28%)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(168,183,143,0.28),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(219,227,211,0.24),transparent_28%)]" />
             <div className="relative grid gap-5">
               <div className="relative overflow-hidden rounded-[1.6rem] border border-border">
                 <Image
@@ -49,7 +49,7 @@ export function HeroSection() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[rgba(22,49,38,0.6)] to-transparent" />
               </div>
-              <div className="rounded-[1.6rem] border border-border bg-[#e4f2d9]/85 p-6">
+              <div className="rounded-[1.6rem] border border-border bg-panel p-6">
                 <div className="text-xs uppercase tracking-[0.28em] text-brand-cyan">Selected outcome</div>
                 <div className="mt-5 text-4xl font-semibold text-brand-ink">+62% qualified leads</div>
                 <p className="mt-4 text-sm leading-7">
@@ -58,11 +58,11 @@ export function HeroSection() {
                 </p>
               </div>
               <div className="grid gap-5 sm:grid-cols-2">
-                <div className="rounded-[1.6rem] border border-border bg-[rgba(255,240,231,0.88)] p-6">
+                <div className="rounded-[1.6rem] border border-border bg-panel p-6">
                   <div className="text-sm text-muted">Launch tempo</div>
                   <div className="mt-3 text-3xl text-brand-ink">6-12 weeks</div>
                 </div>
-                <div className="rounded-[1.6rem] border border-border bg-[rgba(255,240,231,0.88)] p-6">
+                <div className="rounded-[1.6rem] border border-border bg-panel p-6">
                   <div className="text-sm text-muted">Client retention</div>
                   <div className="mt-3 text-3xl text-brand-ink">87%</div>
                 </div>

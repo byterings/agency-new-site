@@ -15,7 +15,7 @@ export function MissionSection() {
             <div className="text-sm uppercase tracking-[0.24em] text-brand-cyan">Core capabilities</div>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               {capabilities.map((item) => (
-                <div key={item} className="rounded-2xl border border-border bg-[rgba(255,240,231,0.9)] px-4 py-3 text-sm text-muted">
+                <div key={item} className="rounded-2xl border border-border bg-panel px-4 py-3 text-sm text-muted">
                   {item}
                 </div>
               ))}

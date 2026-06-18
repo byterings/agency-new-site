@@ -18,7 +18,7 @@ export function MobileNav() {
       <button
         type="button"
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-[rgba(255,239,230,0.9)] text-brand-ink shadow-card"
+        className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-panel text-brand-ink shadow-card"
         aria-label="Toggle navigation"
       >
         {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -30,7 +30,7 @@ export function MobileNav() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.2 }}
-            className="absolute inset-x-0 top-20 mx-6 rounded-3xl border border-border bg-[rgba(255,242,234,0.94)] p-6 shadow-card backdrop-blur-2xl"
+            className="absolute inset-x-0 top-20 mx-6 rounded-3xl border border-border bg-panel p-6 shadow-card backdrop-blur-2xl"
           >
             <nav className="flex flex-col gap-4">
               {navItems.map((item) => {

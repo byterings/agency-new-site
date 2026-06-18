@@ -40,7 +40,7 @@ export function ProjectsGrid() {
             <p className="mt-5 text-base leading-8">{activeProject.impact}</p>
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {activeProject.metrics.map((metric) => (
-                <div key={metric.label} className="rounded-2xl border border-border bg-[rgba(255,240,231,0.88)] p-4">
+                <div key={metric.label} className="rounded-2xl border border-border bg-panel p-4">
                   <div className="text-2xl text-brand-ink">{metric.value}</div>
                   <div className="mt-2 text-xs uppercase tracking-[0.2em] text-muted">
                     {metric.label}

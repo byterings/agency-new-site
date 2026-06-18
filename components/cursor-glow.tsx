@@ -22,7 +22,7 @@ export function CursorGlow() {
   return (
     <motion.div
       aria-hidden
-      className="pointer-events-none fixed z-0 hidden h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(101,231,255,0.18),transparent_70%)] blur-3xl md:block"
+      className="pointer-events-none fixed z-0 hidden h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(199,217,237,0.36),transparent_70%)] blur-3xl md:block"
       style={{ x: smoothX, y: smoothY }}
     />
   );

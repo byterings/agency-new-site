@@ -37,7 +37,7 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
         <p className="mt-3 text-sm leading-7">{project.description}</p>
         <div className="mt-6 flex flex-wrap gap-2">
           {project.technologies.map((tech) => (
-            <span key={tech} className="rounded-full border border-border bg-[rgba(255,240,231,0.9)] px-3 py-1 text-xs text-muted">
+            <span key={tech} className="rounded-full border border-border bg-panel px-3 py-1 text-xs text-muted">
               {tech}
             </span>
           ))}
