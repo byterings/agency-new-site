@@ -1,4 +1,5 @@
 import { ComponentType } from "react";
+import Link from "next/link";
 import * as Icons from "lucide-react";
 import { Service } from "@/types/content";
 import { Reveal } from "@/components/animation/reveal";
@@ -8,8 +9,8 @@ export function ServiceCard({ service, index }: { service: Service; index: numbe
 
   return (
     <Reveal delay={index * 0.08}>
-      <div className="glass-panel group h-full rounded-3xl p-6 transition duration-300 hover:-translate-y-1 hover:border-brand-cyan/40">
-        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-cyan/18 text-brand-forest">
+      <Link href={service.href} className="glass-panel group block h-full rounded-3xl p-6 transition duration-300 hover:-translate-y-1 hover:border-brand-cyan/40">
+        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-cyan/18 text-brand-cyan">
           <Icon className="h-5 w-5" />
         </div>
         <h3 className="mt-6 text-2xl text-brand-ink">{service.title}</h3>
@@ -22,7 +23,10 @@ export function ServiceCard({ service, index }: { service: Service; index: numbe
             </li>
           ))}
         </ul>
-      </div>
+        <span className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-brand-ink">
+          Explore service <span aria-hidden="true">→</span>
+        </span>
+      </Link>
     </Reveal>
   );
 }

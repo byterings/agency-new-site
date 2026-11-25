@@ -9,9 +9,13 @@ export type SocialLink = {
 };
 
 export type Service = {
+  slug: string;
+  href: string;
   title: string;
+  eyebrow: string;
   description: string;
   benefits: string[];
+  details: string[];
   icon: string;
 };
 

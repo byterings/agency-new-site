@@ -4,9 +4,10 @@ export const siteName = "Velora Studio";
 
 export const navItems: NavItem[] = [
   { href: "/", label: "Home" },
-  { href: "/projects", label: "Projects" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" }
+  { href: "/services", label: "Services" },
+  { href: "/digital-marketing", label: "Digital Marketing" },
+  { href: "/business-support", label: "Business Support" },
+  { href: "/about", label: "About Us" }
 ];
 
 export const socialLinks: SocialLink[] = [

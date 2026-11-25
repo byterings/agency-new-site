@@ -4,8 +4,8 @@
 
 :root {
   --background: #f6f7f3;
-  --foreground: #31423c;
-  --muted: #70847a;
+  --foreground: #26362f;
+  --muted: #53645b;
   --border: rgba(139, 168, 136, 0.2);
   --panel: #fdfdfc;
   --accent: #8ba888;
@@ -26,13 +26,14 @@ body {
     var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
+  font-weight: 500;
   min-height: 100vh;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
   background: rgba(168, 183, 143, 0.28);
-  color: #31423c;
+  color: #26362f;
 }
 
 @layer base {
@@ -49,7 +50,7 @@ body {
   }
 
   p {
-    @apply text-muted;
+    @apply font-medium text-muted;
   }
 }
 
@@ -67,7 +68,8 @@ body {
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-brand-cyan via-brand-forest to-brand-sage bg-clip-text text-transparent;
+    background-image: linear-gradient(90deg, #536b57 0%, #70866c 54%, #536b57 100%);
+    @apply bg-clip-text text-transparent;
   }
 }
 

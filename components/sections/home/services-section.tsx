@@ -4,16 +4,18 @@ import { services } from "@/data/services";
 
 export function ServicesSection() {
   return (
-    <section className="section-space">
+    <section id="services" className="section-space scroll-mt-28">
       <div className="shell">
         <SectionHeader
-          eyebrow="Services"
-          title="Creative systems built for real commercial pressure."
-          description="From positioning and identity to launch-ready front-end execution, our work is designed to improve both perception and performance."
+          eyebrow="Four Core Services"
+          title="Integrated services built for measurable business growth."
+          description="From digital product development and marketing to technical consulting and business operations support."
         />
-        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           {services.map((service, index) => (
-            <ServiceCard key={service.title} service={service} index={index} />
+            <div key={service.title}>
+              <ServiceCard service={service} index={index} />
+            </div>
           ))}
         </div>
       </div>

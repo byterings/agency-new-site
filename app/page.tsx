@@ -4,6 +4,7 @@ import { HeroSection } from "@/components/sections/home/hero-section";
 import { HomeCtaSection } from "@/components/sections/home/cta-section";
 import { IntroSection } from "@/components/sections/home/intro-section";
 import { ServicesSection } from "@/components/sections/home/services-section";
+import { ProcessSection } from "@/components/sections/home/process-section";
 import { StatsSection } from "@/components/sections/home/stats-section";
 import { TestimonialsSection } from "@/components/sections/home/testimonials-section";
 import { createMetadata } from "@/lib/seo";
@@ -21,6 +22,7 @@ export default function HomePage() {
       <HeroSection />
       <IntroSection />
       <ServicesSection />
+      <ProcessSection />
       <FeaturedProjectsSection />
       <StatsSection />
       <ClientsSection />

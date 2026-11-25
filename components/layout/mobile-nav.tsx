@@ -39,6 +39,7 @@ export function MobileNav() {
                   <Link
                     key={item.href}
                     href={item.href}
+                    onClick={() => setOpen(false)}
                     className={active ? "text-brand-ink" : "text-muted"}
                   >
                     {item.label}

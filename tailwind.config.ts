@@ -17,10 +17,10 @@ const config: Config = {
         panel: "var(--panel)",
         accent: "var(--accent)",
         brand: {
-          ink: "#31423c",
+          ink: "#26362f",
           midnight: "#57685e",
           forest: "#8ba888",
-          cyan: "#a8b78f",
+          cyan: "#536b57",
           blue: "#c7d9ed",
           peach: "#f6f7f3",
           gold: "#fdfdfc",

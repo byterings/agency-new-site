@@ -33,7 +33,7 @@ export function MagneticButton({ href, label, className }: MagneticButtonProps) 
       <Link
         href={href}
         className={cn(
-          "inline-flex items-center gap-2 rounded-full border border-brand-cyan/50 bg-gradient-to-r from-brand-sage to-brand-forest px-6 py-3 text-sm font-semibold text-brand-ink transition-colors hover:from-brand-cyan hover:to-brand-sage",
+          "inline-flex items-center gap-2 rounded-full border border-brand-cyan/50 bg-gradient-to-r from-brand-sage to-brand-forest px-6 py-3 text-sm font-semibold text-brand-ink transition-colors hover:from-brand-sage hover:to-brand-forest",
           className
         )}
       >

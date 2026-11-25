@@ -29,7 +29,7 @@ export function HeroSection() {
               href="/projects"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-panel px-6 py-3 text-sm font-semibold text-brand-ink transition hover:bg-brand-peach"
             >
-              <Play className="h-4 w-4 text-brand-forest" />
+              <Play className="h-4 w-4 text-brand-cyan" />
               Explore case studies
             </Link>
           </div>

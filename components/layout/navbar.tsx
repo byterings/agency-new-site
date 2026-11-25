@@ -45,14 +45,14 @@ export function Navbar() {
             </div>
           </Link>
 
-          <nav className="hidden items-center gap-8 lg:flex">
+          <nav className="hidden items-center gap-4 xl:gap-6 lg:flex">
             {navItems.map((item) => {
               const active = pathname === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="group relative text-sm text-muted transition hover:text-brand-ink"
+                  className="group relative text-xs text-muted transition hover:text-brand-ink xl:text-sm"
                 >
                   {item.label}
                   <span
@@ -66,7 +66,7 @@ export function Navbar() {
           </nav>
 
           <div className="hidden lg:block">
-            <MagneticButton href="/contact" label="Book a call" />
+            <MagneticButton href="/contact" label="Book a Strategy Call" />
           </div>
 
           <MobileNav />

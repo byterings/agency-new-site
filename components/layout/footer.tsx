@@ -21,6 +21,8 @@ export function Footer() {
                 {item.label}
               </Link>
             ))}
+            <Link href="/projects">Projects</Link>
+            <Link href="/contact">Contact</Link>
           </div>
         </div>
         <div>
